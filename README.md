@@ -28,3 +28,8 @@ Tech Stack
 * Database: SQLite
 * Data Processing: Pandas
 * Version Control: Git & GitHub
+<img width="960" height="485" alt="Screenshot 2025-12-11 235946" src="https://github.com/user-attachments/assets/18f701c3-791b-4bc6-b220-a53af69a37e8" />
+<img width="957" height="483" alt="Screenshot 2025-12-12 000208" src="https://github.com/user-attachments/assets/d4dec664-3d7d-40f9-8ad4-d560c0805dfa" />
+
+
+  
